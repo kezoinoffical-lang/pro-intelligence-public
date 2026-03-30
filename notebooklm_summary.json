@@ -1,24 +1,24 @@
 {
   "_meta": {
     "title": "PROIntelligence Weekly Summary for NotebookLM",
-    "generated": "2026-03-23T06:00:01.298681",
-    "week": "2026-W12",
+    "generated": "2026-03-30T06:00:01.575429",
+    "week": "2026-W13",
     "purpose": "NotebookLM analysis source - contains trading system performance, patterns, and system state",
     "WARNING": "This file is auto-generated. API keys and secrets are redacted."
   },
   "1_virtual_trades_stats": {
-    "updated": "2026-03-20",
-    "total_trades": 26,
+    "updated": "2026-03-27",
+    "total_trades": 40,
     "wins": 7,
-    "losses": 19,
+    "losses": 33,
     "timeouts": 0,
-    "win_rate": 26.9,
+    "win_rate": 17.5,
     "avg_win_pct": 3.0,
-    "avg_loss_pct": -1.8,
-    "profit_factor": 0.61,
-    "total_pnl_pct": -13.22,
-    "avg_hold_days": 1.9,
-    "open_positions": 2,
+    "avg_loss_pct": -1.84,
+    "profit_factor": 0.35,
+    "total_pnl_pct": -39.59,
+    "avg_hold_days": 1.4,
+    "open_positions": 3,
     "by_pattern": {
       "1h_EMA21break+ADX14>25+RSI9<45": {
         "wins": 0,
@@ -62,18 +62,18 @@
       },
       "1h_BB_lower_20_20+RSI9<30": {
         "wins": 5,
-        "losses": 0,
-        "total_pnl": 14.850000000000001
+        "losses": 7,
+        "total_pnl": 0.9899999999999993
       },
       "1h_MACD_8_21_5_GC+RSI14<45": {
         "wins": 2,
-        "losses": 4,
-        "total_pnl": -1.9999999999999991
+        "losses": 6,
+        "total_pnl": -6.059999999999999
       },
       "1h_BB_lower_20_20+RSI9<35": {
         "wins": 0,
-        "losses": 7,
-        "total_pnl": -11.829999999999998
+        "losses": 12,
+        "total_pnl": -20.28
       }
     },
     "by_symbol": {
@@ -84,52 +84,52 @@
       },
       "LHX": {
         "wins": 5,
-        "losses": 0,
-        "total_pnl": 14.850000000000001
+        "losses": 7,
+        "total_pnl": 0.9899999999999993
       },
       "4188.T": {
         "wins": 2,
-        "losses": 4,
-        "total_pnl": -1.9999999999999991
+        "losses": 6,
+        "total_pnl": -6.059999999999999
       },
       "ES": {
         "wins": 0,
-        "losses": 7,
-        "total_pnl": -11.829999999999998
+        "losses": 12,
+        "total_pnl": -20.28
       }
     },
     "by_regime": {
       "CAUTION": {
         "wins": 7,
-        "losses": 19,
-        "total_pnl": -13.219999999999988
+        "losses": 33,
+        "total_pnl": -39.58999999999998
       }
     }
   },
   "2_pattern_performance": {
-    "1h_BB_lower_20_20_RSI9lt35": {
-      "total": 7,
-      "wins": 0,
+    "1h_BB_lower_20_20_RSI9lt30": {
+      "total": 12,
+      "wins": 5,
       "losses": 7,
+      "timeouts": 0,
+      "win_rate": 41.7,
+      "avg_pnl_pct": 0.08
+    },
+    "1h_BB_lower_20_20_RSI9lt35": {
+      "total": 12,
+      "wins": 0,
+      "losses": 12,
       "timeouts": 0,
       "win_rate": 0.0,
       "avg_pnl_pct": -1.69
     },
     "1h_MACD_8_21_5_GC_RSI14lt45": {
-      "total": 6,
+      "total": 8,
       "wins": 2,
-      "losses": 4,
+      "losses": 6,
       "timeouts": 0,
-      "win_rate": 33.3,
-      "avg_pnl_pct": -0.33
-    },
-    "1h_BB_lower_20_20_RSI9lt30": {
-      "total": 5,
-      "wins": 5,
-      "losses": 0,
-      "timeouts": 0,
-      "win_rate": 100.0,
-      "avg_pnl_pct": 2.97
+      "win_rate": 25.0,
+      "avg_pnl_pct": -0.76
     },
     "1h_EMA34break_ADX14gt25_RSI9lt50": {
       "total": 1,
@@ -198,25 +198,18 @@
   },
   "3_top_symbols": {
     "LHX": {
-      "total": 5,
+      "total": 12,
       "wins": 5,
-      "losses": 0,
-      "win_rate": 100.0,
-      "total_pnl_pct": 14.85
+      "losses": 7,
+      "win_rate": 41.7,
+      "total_pnl_pct": 0.99
     },
     "4188.T": {
-      "total": 6,
+      "total": 8,
       "wins": 2,
-      "losses": 4,
-      "win_rate": 33.3,
-      "total_pnl_pct": -2.0
-    },
-    "ES": {
-      "total": 7,
-      "wins": 0,
-      "losses": 7,
-      "win_rate": 0.0,
-      "total_pnl_pct": -11.83
+      "losses": 6,
+      "win_rate": 25.0,
+      "total_pnl_pct": -6.06
     },
     "7731.T": {
       "total": 8,
@@ -224,36 +217,43 @@
       "losses": 8,
       "win_rate": 0.0,
       "total_pnl_pct": -14.24
+    },
+    "ES": {
+      "total": 12,
+      "wins": 0,
+      "losses": 12,
+      "win_rate": 0.0,
+      "total_pnl_pct": -20.28
     }
   },
   "4_library_overview": {
     "technical": {
-      "files": 19,
+      "files": 25,
       "subdirs": 3
     },
     "fundamentals": {
-      "files": 207,
-      "subdirs": 41
+      "files": 376,
+      "subdirs": 42
     },
     "sentiment": {
-      "files": 39,
-      "subdirs": 9
+      "files": 61,
+      "subdirs": 10
     },
     "darkpool": {
-      "files": 32,
-      "subdirs": 9
+      "files": 44,
+      "subdirs": 10
     },
     "institutional": {
-      "files": 544,
-      "subdirs": 9
+      "files": 566,
+      "subdirs": 10
     },
     "macro": {
-      "files": 20,
+      "files": 35,
       "subdirs": 0
     },
     "knowledge": {
-      "files": 34,
-      "subdirs": 7
+      "files": 47,
+      "subdirs": 8
     },
     "index": {
       "files": 48,
@@ -710,36 +710,31 @@
   },
   "6_system_state": {
     "_meta": {
-      "generated": "2026-03-23T05:30:01.574504",
+      "generated": "2026-03-30T05:30:01.805116",
       "version": "v29",
       "ec2_instance": "i-0c18bb6d68325dae7",
       "ip": "50.17.25.199"
     },
     "running_scripts": [
       {
-        "pid": "829104",
-        "script": "ibkr_watchdog.py",
-        "cmd": "ibkr_watchdog.py"
-      },
-      {
-        "pid": "829106",
-        "script": "error_order_radar.py",
-        "cmd": "error_order_radar.py"
-      },
-      {
-        "pid": "829107",
+        "pid": "1510661",
         "script": "system_state.py",
         "cmd": "system_state.py"
       },
       {
-        "pid": "829108",
+        "pid": "1510662",
         "script": "error_order_radar.py",
         "cmd": "error_order_radar.py"
       },
       {
-        "pid": "311040",
-        "script": "openclaw-gateway",
-        "cmd": "openclaw-gateway"
+        "pid": "1510664",
+        "script": "ibkr_watchdog.py",
+        "cmd": "ibkr_watchdog.py"
+      },
+      {
+        "pid": "1510667",
+        "script": "error_order_radar.py",
+        "cmd": "error_order_radar.py"
       },
       {
         "pid": "-",
@@ -781,6 +776,10 @@
             "-5297012911": {
               "enabled": true,
               "requireMention": true
+            },
+            "-1003775370956": {
+              "enabled": true,
+              "requireMention": false
             }
           }
         },
@@ -836,7 +835,7 @@
     },
     "cron_schedule": [
       "*/10 * * * 1-5 /usr/bin/python3 /home/ubuntu/professional_intelligence/alpha/error_order_radar.py >> /home/ubuntu/professional_intelligence/alpha/logs/error_order.log 2>&1",
-      "*/5 * * * * cd ~/professional_intelligence/alpha && python3 ibkr_watchdog.py >> logs/ibkr_watchdog.log 2>&1",
+      "*/5 * * * 1-5 cd ~/professional_intelligence/alpha && python3 ibkr_watchdog.py >> logs/ibkr_watchdog.log 2>&1",
       "*/5 * * * * cp ~/.openclaw/openclaw.json ~/professional_intelligence/openclaw_backup.json",
       "0 * * * 1-5 /bin/bash /home/ubuntu/professional_intelligence/scan_and_report.sh >> /home/ubuntu/professional_intelligence/pro_cron.log 2>&1",
       "0 0,3,6 * * 1-5 /usr/bin/python3 /home/ubuntu/professional_intelligence/alpha/radio_scanner.py >> /home/ubuntu/professional_intelligence/alpha/scanner.log 2>&1",
@@ -870,13 +869,17 @@
       "45 22 * * 1-5 cd ~/professional_intelligence/alpha && python3 claude_guide.py >> logs/claude_guide.log 2>&1",
       "@reboot cd /home/ubuntu/professional_intelligence/alpha && /usr/bin/python3 library_web.py >> /home/ubuntu/professional_intelligence/alpha/logs/library_web.log 2>&1 &",
       "@reboot sleep 30 && nohup python3 ~/professional_intelligence/alpha_scanner/stock_analyzer_bot.py > /dev/null 2>&1 &",
-      "0 * * * * /home/ubuntu/professional_intelligence/git_auto_push.sh >> /home/ubuntu/professional_intelligence/logs/git_push.log 2>&1",
+      "*/30 * * * * /home/ubuntu/professional_intelligence/git_auto_push.sh >> /home/ubuntu/professional_intelligence/logs/git_push.log 2>&1",
       "0 23 * * 1-5 cd ~/professional_intelligence/alpha && python3 library_enricher.py >> logs/library_enricher.log 2>&1",
       "45 22 * * 1-5 cd ~/professional_intelligence/alpha && python3 virtual_tracker.py >> logs/virtual_tracker.log 2>&1",
       "@reboot cd ~/professional_intelligence/alpha && PYTHONUNBUFFERED=1 nohup python3 tg_file_proxy.py >> logs/tg_proxy.log 2>&1 &",
       "*/30 * * * * cd ~/professional_intelligence/alpha && python3 system_state.py >> logs/system_state.log 2>&1",
       "0 6 * * 1 cd ~/professional_intelligence/alpha && python3 notebooklm_summary.py >> logs/notebooklm.log 2>&1",
-      "*/5 13-19 * * 1-5 cd ~/professional_intelligence/alpha && python3 v8_alpaca_daytrade.py >> logs/v8_alpaca.log 2>&1"
+      "*/5 13-19 * * 1-5 cd ~/professional_intelligence/alpha && python3 v8_alpaca_daytrade.py >> logs/v8_alpaca.log 2>&1",
+      "[REDACTED]",
+      "0 * * * 1-5 cd ~/professional_intelligence/alpha && python3 production_watchdog.py --check >> ~/professional_intelligence/alpha/logs/production_watchdog.log 2>&1",
+      "0 14 * * 1-5 cd ~/professional_intelligence/alpha && python3 production_watchdog.py --daily >> ~/professional_intelligence/alpha/logs/production_watchdog.log 2>&1",
+      "*/30 * * * * cd ~/professional_intelligence && python3 generate_code_snapshot.py >> /dev/null 2>&1"
     ],
     "api_status": {
       "_note": "API details redacted for public",
@@ -886,48 +889,53 @@
     "recent_changes": [
       {
         "type": "git",
-        "entry": "6872ccb state: 2026-03-23 05:00"
+        "entry": "8b1ab87 auto-sync: 2026-03-30 05:30"
       },
       {
         "type": "git",
-        "entry": "b8e771d auto-sync: 2026-03-23 05:00"
+        "entry": "ade0f59 state: 2026-03-30 05:00"
       },
       {
         "type": "git",
-        "entry": "730cd1a state: 2026-03-23 04:30"
+        "entry": "de62d73 auto-sync: 2026-03-30 05:00"
       },
       {
         "type": "git",
-        "entry": "0346cd8 state: 2026-03-23 04:00"
+        "entry": "80ddbb1 state: 2026-03-30 04:30"
       },
       {
         "type": "git",
-        "entry": "a8eab13 auto-sync: 2026-03-23 04:00"
+        "entry": "2774ddf auto-sync: 2026-03-30 04:30"
       },
       {
         "type": "git",
-        "entry": "d787c53 state: 2026-03-23 03:30"
+        "entry": "0f320dc state: 2026-03-30 04:00"
       },
       {
         "type": "git",
-        "entry": "badd15c state: 2026-03-23 03:00"
+        "entry": "c101228 auto-sync: 2026-03-30 04:00"
       },
       {
         "type": "git",
-        "entry": "f280cae auto-sync: 2026-03-23 03:00"
+        "entry": "1e477ef state: 2026-03-30 03:30"
       },
       {
         "type": "git",
-        "entry": "43a6a0d state: 2026-03-23 02:30"
+        "entry": "2a48bae auto-sync: 2026-03-30 03:30"
       },
       {
         "type": "git",
-        "entry": "342322e state: 2026-03-23 02:00"
+        "entry": "d4d2ce6 state: 2026-03-30 03:00"
       },
       {
         "type": "file_modified",
-        "file": "[REDACTED]",
-        "time": "2026-03-23 04:53"
+        "file": "radar_to_price_action.py",
+        "time": "2026-03-30 00:19"
+      },
+      {
+        "type": "file_modified",
+        "file": "daily_scanner.py",
+        "time": "2026-03-30 00:35"
       },
       {
         "type": "soul_backup",
@@ -993,13 +1001,13 @@
       },
       {
         "id": "info",
-        "task": "仮想トラッカー: 26件決済済み",
+        "task": "仮想トラッカー: 40件決済済み",
         "status": "tracking"
       }
     ]
   },
   "7_changelog": {
-    "last_updated": "2026-03-23T05:00:02.406654",
+    "last_updated": "2026-03-30T03:00:02.168402",
     "entries": [
       {
         "timestamp": "2026-03-16T05:11:45.146965",
@@ -1412,6 +1420,369 @@
         "after": {
           "hash": "6b6b3a7b7d59b2dc",
           "size": 1736,
+          "head": "[REDACTED]"
+        }
+      },
+      {
+        "timestamp": "2026-03-23T08:00:01.504691",
+        "file": "crontab",
+        "path": "crontab -l",
+        "action": "modified",
+        "before": {
+          "hash": "a57dbccdb79bea24"
+        },
+        "after": {
+          "hash": "37a10be706735f9e"
+        }
+      },
+      {
+        "timestamp": "2026-03-24T01:30:01.625665",
+        "file": "openclaw_config",
+        "path": "/home/ubuntu/.openclaw/openclaw.json",
+        "action": "modified",
+        "before": {
+          "hash": "016b524fe7fa26e4",
+          "size": 6081
+        },
+        "after": {
+          "hash": "6b0afe26770a67e5",
+          "size": 6219,
+          "head": "{\n  \"meta\": {\n    \"lastTouchedVersion\": \"2026.3.7\",\n    \"lastTouchedAt\": \"2026-03-24T01:27:10.874Z\"\n  },\n  \"wizard\": {\n    \"lastRunAt\": \"2026-03-15T17:32:48.135Z\",\n    \"lastRunVersion\": \"2026.3.7\",\n  "
+        }
+      },
+      {
+        "timestamp": "2026-03-28T09:30:01.597387",
+        "file": "daily_scanner",
+        "path": "/home/ubuntu/professional_intelligence/alpha/daily_scanner.py",
+        "action": "modified",
+        "before": {
+          "hash": "58c0bd7bfdac4861",
+          "size": 74453
+        },
+        "after": {
+          "hash": "0d2fe7feb13aec2b",
+          "size": 72277,
+          "head": "#!/usr/bin/env python3\n\"\"\"\nデイリースキャナー v8 - V3リスク管理統合\nrisk=0.5%, SL=1.5xATR, DD stop/liquidate, daily loss limit, CAUTION=Gold only\n💎パターン検出 → 織り込み度スコアリング(閾値12+) → RR 2:1 TP/SL → IBKR発注 → Telegram通知\n\nv7統"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T09:30:01.597387",
+        "file": "telegram_helper",
+        "path": "/home/ubuntu/professional_intelligence/alpha/telegram_helper.py",
+        "action": "modified",
+        "before": {
+          "hash": "ef20703043272fed",
+          "size": 14534
+        },
+        "after": {
+          "hash": "2088ba6dcd92149e",
+          "size": 15283,
+          "head": "#!/usr/bin/env python3\n\"\"\"\ntelegram_helper.py — PROインテリジェンス 統一TG通知モジュール\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n全スクリプト共通の send_telegram_smart() を提供。\n\nルール:\n- 会話: 先頭100文字キャプション + 全文txt添"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T10:30:02.304021",
+        "file": "daily_scanner",
+        "path": "/home/ubuntu/professional_intelligence/alpha/daily_scanner.py",
+        "action": "modified",
+        "before": {
+          "hash": "0d2fe7feb13aec2b",
+          "size": 72277
+        },
+        "after": {
+          "hash": "1b9451e9abb7ffb8",
+          "size": 71669,
+          "head": "#!/usr/bin/env python3\n\"\"\"\nデイリースキャナー v8 - V3リスク管理統合\nrisk=0.5%, SL=1.5xATR, DD stop/liquidate, daily loss limit, CAUTION=Gold only\n💎パターン検出 → 織り込み度スコアリング(閾値12+) → RR 2:1 TP/SL → IBKR発注 → Telegram通知\n\nv7統"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T11:30:01.994276",
+        "file": "daily_scanner",
+        "path": "/home/ubuntu/professional_intelligence/alpha/daily_scanner.py",
+        "action": "modified",
+        "before": {
+          "hash": "1b9451e9abb7ffb8",
+          "size": 71669
+        },
+        "after": {
+          "hash": "8d28a91f0ea7c48b",
+          "size": 71976,
+          "head": "#!/usr/bin/env python3\n\"\"\"\nデイリースキャナー v8 - V3リスク管理統合\nrisk=0.5%, SL=1.5xATR, DD stop/liquidate, daily loss limit, CAUTION=Gold only\n💎パターン検出 → 織り込み度スコアリング(閾値12+) → RR 2:1 TP/SL → IBKR発注 → Telegram通知\n\nv7統"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T11:30:01.994276",
+        "file": "unusual_whales",
+        "path": "/home/ubuntu/professional_intelligence/alpha/unusual_whales.py",
+        "action": "modified",
+        "before": {
+          "hash": "c0a0aebf4900b7be",
+          "size": 30770
+        },
+        "after": {
+          "hash": "fac19a229a53b8e7",
+          "size": 31690,
+          "head": "#!/usr/bin/env python3\n\"\"\"\nunusual_whales.py — Unusual Whales API統合\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n① 大口オプションフロー → スコアリングに反映\n② インサイダー取引 → スコアリングに反映\n③ 議員(政治家)トレード → スコアリングに反映\n\ndaily_scannerから"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T11:30:01.994276",
+        "file": "jquants_collector",
+        "path": "/home/ubuntu/professional_intelligence/alpha/jquants_collector.py",
+        "action": "modified",
+        "before": {
+          "hash": "0d458b1832de6200",
+          "size": 27870
+        },
+        "after": {
+          "hash": "4500f52feefaf23d",
+          "size": 28288,
+          "head": "[REDACTED]"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T11:30:01.994276",
+        "file": "library_enricher",
+        "path": "/home/ubuntu/professional_intelligence/alpha/library_enricher.py",
+        "action": "modified",
+        "before": {
+          "hash": "b6e2052656bf35ec",
+          "size": 18375
+        },
+        "after": {
+          "hash": "07c44b4bbe7a7ad0",
+          "size": 17941,
+          "head": "#!/usr/bin/env python3\n\"\"\"\nlibrary_enricher.py — 図書館自動蓄積エンジン\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n605銘柄の図書館データを毎日自動で蓄積。\nウォーレンのガイドコメントに十分なデータソースを提供する。\n\n蓄積対象:\n  1. technical/  — 日足テクニカル指標スナッ"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T14:30:01.699908",
+        "file": "crontab",
+        "path": "crontab -l",
+        "action": "modified",
+        "before": {
+          "hash": "37a10be706735f9e"
+        },
+        "after": {
+          "hash": "85f4e78780c8f4c6"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T15:00:01.600886",
+        "file": "daily_scanner",
+        "path": "/home/ubuntu/professional_intelligence/alpha/daily_scanner.py",
+        "action": "modified",
+        "before": {
+          "hash": "8d28a91f0ea7c48b",
+          "size": 71976
+        },
+        "after": {
+          "hash": "95a09d1dd4bf031d",
+          "size": 71995,
+          "head": "#!/usr/bin/env python3\n\"\"\"\nデイリースキャナー v8 - V3リスク管理統合\nrisk=0.5%, SL=1.5xATR, DD stop/liquidate, daily loss limit, CAUTION=Gold only\n💎パターン検出 → 織り込み度スコアリング(閾値12+) → RR 2:1 TP/SL → IBKR発注 → Telegram通知\n\nv7統"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T22:00:01.649734",
+        "file": "ebs_snapshot",
+        "path": "/home/ubuntu/professional_intelligence/ebs_daily_snapshot.sh",
+        "action": "modified",
+        "before": {
+          "hash": "f682a7bc8157b08f",
+          "size": 2056
+        },
+        "after": {
+          "hash": "41f3c81b2a18b3d2",
+          "size": 2058,
+          "head": "#!/bin/bash\n# ebs_daily_snapshot.sh — 毎日EBSスナップショット + 7日超削除\n# cron: 0 14 * * * /home/ubuntu/professional_intelligence/ebs_daily_snapshot.sh >> /home/ubuntu/professional_intelligence/logs/ebs_snapshot."
+        }
+      },
+      {
+        "timestamp": "2026-03-28T23:00:02.076173",
+        "file": "daily_scanner",
+        "path": "/home/ubuntu/professional_intelligence/alpha/daily_scanner.py",
+        "action": "modified",
+        "before": {
+          "hash": "95a09d1dd4bf031d",
+          "size": 71995
+        },
+        "after": {
+          "hash": "e73acc7a831d5549",
+          "size": 72007,
+          "head": "#!/usr/bin/env python3\n\"\"\"\nデイリースキャナー v8 - V3リスク管理統合\nrisk=0.5%, SL=1.5xATR, DD stop/liquidate, daily loss limit, CAUTION=Gold only\n💎パターン検出 → 織り込み度スコアリング(閾値12+) → RR 2:1 TP/SL → IBKR発注 → Telegram通知\n\nv7統"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T23:00:02.076173",
+        "file": "telegram_helper",
+        "path": "/home/ubuntu/professional_intelligence/alpha/telegram_helper.py",
+        "action": "modified",
+        "before": {
+          "hash": "2088ba6dcd92149e",
+          "size": 15283
+        },
+        "after": {
+          "hash": "0f46de273d11bee3",
+          "size": 15275,
+          "head": "#!/usr/bin/env python3\n\"\"\"\ntelegram_helper.py — PROインテリジェンス 統一TG通知モジュール\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n全スクリプト共通の send_telegram_smart() を提供。\n\nルール:\n- 会話: 先頭100文字キャプション + 全文txt添"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T23:00:02.076173",
+        "file": "unusual_whales",
+        "path": "/home/ubuntu/professional_intelligence/alpha/unusual_whales.py",
+        "action": "modified",
+        "before": {
+          "hash": "fac19a229a53b8e7",
+          "size": 31690
+        },
+        "after": {
+          "hash": "11bceacc750d1d5e",
+          "size": 31690,
+          "head": "#!/usr/bin/env python3\n\"\"\"\nunusual_whales.py — Unusual Whales API統合\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\n① 大口オプションフロー → スコアリングに反映\n② インサイダー取引 → スコアリングに反映\n③ 議員(政治家)トレード → スコアリングに反映\n\ndaily_scannerから"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T23:00:02.076173",
+        "file": "jquants_collector",
+        "path": "/home/ubuntu/professional_intelligence/alpha/jquants_collector.py",
+        "action": "modified",
+        "before": {
+          "hash": "4500f52feefaf23d",
+          "size": 28288
+        },
+        "after": {
+          "hash": "cf03cbb767f2eda5",
+          "size": 28288,
+          "head": "[REDACTED]"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T23:00:02.076173",
+        "file": "ibkr_trader",
+        "path": "/home/ubuntu/professional_intelligence/alpha/ibkr_trader.py",
+        "action": "modified",
+        "before": {
+          "hash": "21d3b49f3d27e840",
+          "size": 19201
+        },
+        "after": {
+          "hash": "9481718822d5541b",
+          "size": 19203,
+          "head": "from telegram_helper import send_telegram_smart\n#!/usr/bin/env python3\n\"\"\"\nIBKR Paper Account Trader\n- ib_insyncでIBKRペーパー口座(port 4002)に接続\n- best_logics.jsonの💎宝石箱シグナルに基づいて発注\n- rules.jsonのリスク管理ルールを厳守\n- "
+        }
+      },
+      {
+        "timestamp": "2026-03-28T23:00:02.076173",
+        "file": "virtual_tracker",
+        "path": "/home/ubuntu/professional_intelligence/alpha/virtual_tracker.py",
+        "action": "modified",
+        "before": {
+          "hash": "4b710d5dfcfcd3bf",
+          "size": 21369
+        },
+        "after": {
+          "hash": "7f3757ff10c34d9b",
+          "size": 20827,
+          "head": "#!/usr/bin/env python3\n\"\"\"\nvirtual_tracker.py — 全エントリーポイント仮想トラッキング\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\nconviction 12+の全シグナルに仮想エントリーし、実際の値動きで\nSL/TPどちらにヒットしたかを追跡。max_positions制限なし。\n"
+        }
+      },
+      {
+        "timestamp": "2026-03-28T23:00:02.076173",
+        "file": "claude_guide",
+        "path": "/home/ubuntu/professional_intelligence/alpha/claude_guide.py",
+        "action": "modified",
+        "before": {
+          "hash": "2d872079d7bfabba",
+          "size": 12198
+        },
+        "after": {
+          "hash": "a46fda40ee03266b",
+          "size": 12200,
+          "head": "#!/usr/bin/env python3\n\"\"\"\nclaude_guide.py — 濃厚/激熱エントリー時の自動ガイドコメント\n━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━\ndaily_scanner がエントリー通知を出した直後に:\n1. signals/ のエントリーファイルを検出\n2. 対象銘柄の図書館データ（index/・"
+        }
+      },
+      {
+        "timestamp": "2026-03-29T09:00:02.292925",
+        "file": "openclaw_config",
+        "path": "/home/ubuntu/.openclaw/openclaw.json",
+        "action": "modified",
+        "before": {
+          "hash": "6b0afe26770a67e5",
+          "size": 6219
+        },
+        "after": {
+          "hash": "c19fc4f496b19016",
+          "size": 7245,
+          "head": "{\n  \"meta\": {\n    \"lastTouchedVersion\": \"2026.3.7\",\n    \"lastTouchedAt\": \"2026-03-24T01:27:10.874Z\"\n  },\n  \"wizard\": {\n    \"lastRunAt\": \"2026-03-15T17:32:48.135Z\",\n    \"lastRunVersion\": \"2026.3.7\",\n  "
+        }
+      },
+      {
+        "timestamp": "2026-03-29T09:30:01.623495",
+        "file": "openclaw_config",
+        "path": "/home/ubuntu/.openclaw/openclaw.json",
+        "action": "modified",
+        "before": {
+          "hash": "c19fc4f496b19016",
+          "size": 7245
+        },
+        "after": {
+          "hash": "cea7cb312b0e50fb",
+          "size": 7321,
+          "head": "{\n  \"meta\": {\n    \"lastTouchedVersion\": \"2026.3.7\",\n    \"lastTouchedAt\": \"2026-03-29T09:25:49.968Z\"\n  },\n  \"wizard\": {\n    \"lastRunAt\": \"2026-03-15T17:32:48.135Z\",\n    \"lastRunVersion\": \"2026.3.7\",\n  "
+        }
+      },
+      {
+        "timestamp": "2026-03-29T23:30:01.314545",
+        "file": "git_auto_push",
+        "path": "/home/ubuntu/professional_intelligence/git_auto_push.sh",
+        "action": "modified",
+        "before": {
+          "hash": "ebc2c8375e9c8f38",
+          "size": 575
+        },
+        "after": {
+          "hash": "afe4b62deae733c1",
+          "size": 622,
+          "head": "#!/bin/bash\n# git_auto_push.sh — 1時間ごとに自動commit & push\ncd /home/ubuntu/professional_intelligence || exit 1\n\npython3 generate_code_snapshot.py 2>/dev/null\n\n# 変更がなければスキップ\nif git diff --quiet HEAD && git"
+        }
+      },
+      {
+        "timestamp": "2026-03-29T23:30:01.314545",
+        "file": "crontab",
+        "path": "crontab -l",
+        "action": "modified",
+        "before": {
+          "hash": "85f4e78780c8f4c6"
+        },
+        "after": {
+          "hash": "9be88d3dd9a272be"
+        }
+      },
+      {
+        "timestamp": "2026-03-30T00:00:02.405323",
+        "file": "crontab",
+        "path": "crontab -l",
+        "action": "modified",
+        "before": {
+          "hash": "9be88d3dd9a272be"
+        },
+        "after": {
+          "hash": "d10fc0d0bb6b50df"
+        }
+      },
+      {
+        "timestamp": "2026-03-30T03:00:02.161740",
+        "file": "gitignore",
+        "path": "/home/ubuntu/professional_intelligence/.gitignore",
+        "action": "modified",
+        "before": {
+          "hash": "a3421150f0c2367f",
+          "size": 729
+        },
+        "after": {
+          "hash": "f553dbdf76349a05",
+          "size": 739,
           "head": "[REDACTED]"
         }
       }
