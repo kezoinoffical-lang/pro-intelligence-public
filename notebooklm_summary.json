@@ -1,23 +1,23 @@
 {
   "_meta": {
     "title": "PROIntelligence Weekly Summary for NotebookLM",
-    "generated": "2026-04-13T06:00:01.331409",
-    "week": "2026-W15",
+    "generated": "2026-04-20T06:00:01.415386",
+    "week": "2026-W16",
     "purpose": "NotebookLM analysis source - contains trading system performance, patterns, and system state",
     "WARNING": "This file is auto-generated. API keys and secrets are redacted."
   },
   "1_virtual_trades_stats": {
-    "updated": "2026-04-10",
-    "total_trades": 64,
-    "wins": 12,
-    "losses": 52,
+    "updated": "2026-04-17",
+    "total_trades": 79,
+    "wins": 17,
+    "losses": 62,
     "timeouts": 0,
-    "win_rate": 18.8,
-    "avg_win_pct": 3.02,
+    "win_rate": 21.5,
+    "avg_win_pct": 3.03,
     "avg_loss_pct": -1.85,
-    "profit_factor": 0.38,
-    "total_pnl_pct": -60.13,
-    "avg_hold_days": 1.5,
+    "profit_factor": 0.45,
+    "total_pnl_pct": -63.18,
+    "avg_hold_days": 1.4,
     "open_positions": 0,
     "by_pattern": {
       "1h_EMA21break+ADX14>25+RSI9<45": {
@@ -62,18 +62,18 @@
       },
       "1h_BB_lower_20_20+RSI9<30": {
         "wins": 5,
-        "losses": 14,
-        "total_pnl": -12.870000000000003
+        "losses": 19,
+        "total_pnl": -22.770000000000003
       },
       "1h_MACD_8_21_5_GC+RSI14<45": {
-        "wins": 7,
+        "wins": 12,
         "losses": 11,
-        "total_pnl": -0.9099999999999957
+        "total_pnl": 14.390000000000006
       },
       "1h_BB_lower_20_20+RSI9<35": {
         "wins": 0,
-        "losses": 19,
-        "total_pnl": -32.11000000000001
+        "losses": 24,
+        "total_pnl": -40.559999999999995
       }
     },
     "by_symbol": {
@@ -84,52 +84,52 @@
       },
       "LHX": {
         "wins": 5,
-        "losses": 14,
-        "total_pnl": -12.870000000000003
+        "losses": 19,
+        "total_pnl": -22.770000000000003
       },
       "4188.T": {
-        "wins": 7,
+        "wins": 12,
         "losses": 11,
-        "total_pnl": -0.9099999999999957
+        "total_pnl": 14.390000000000006
       },
       "ES": {
         "wins": 0,
-        "losses": 19,
-        "total_pnl": -32.11000000000001
+        "losses": 24,
+        "total_pnl": -40.559999999999995
       }
     },
     "by_regime": {
       "CAUTION": {
-        "wins": 12,
-        "losses": 52,
-        "total_pnl": -60.12999999999994
+        "wins": 17,
+        "losses": 62,
+        "total_pnl": -63.1799999999999
       }
     }
   },
   "2_pattern_performance": {
     "1h_BB_lower_20_20_RSI9lt30": {
-      "total": 19,
+      "total": 24,
       "wins": 5,
-      "losses": 14,
+      "losses": 19,
       "timeouts": 0,
-      "win_rate": 26.3,
-      "avg_pnl_pct": -0.68
+      "win_rate": 20.8,
+      "avg_pnl_pct": -0.95
     },
     "1h_BB_lower_20_20_RSI9lt35": {
-      "total": 19,
+      "total": 24,
       "wins": 0,
-      "losses": 19,
+      "losses": 24,
       "timeouts": 0,
       "win_rate": 0.0,
       "avg_pnl_pct": -1.69
     },
     "1h_MACD_8_21_5_GC_RSI14lt45": {
-      "total": 18,
-      "wins": 7,
+      "total": 23,
+      "wins": 12,
       "losses": 11,
       "timeouts": 0,
-      "win_rate": 38.9,
-      "avg_pnl_pct": -0.05
+      "win_rate": 52.2,
+      "avg_pnl_pct": 0.63
     },
     "1h_EMA34break_ADX14gt25_RSI9lt50": {
       "total": 1,
@@ -198,18 +198,11 @@
   },
   "3_top_symbols": {
     "4188.T": {
-      "total": 18,
-      "wins": 7,
+      "total": 23,
+      "wins": 12,
       "losses": 11,
-      "win_rate": 38.9,
-      "total_pnl_pct": -0.91
-    },
-    "LHX": {
-      "total": 19,
-      "wins": 5,
-      "losses": 14,
-      "win_rate": 26.3,
-      "total_pnl_pct": -12.87
+      "win_rate": 52.2,
+      "total_pnl_pct": 14.39
     },
     "7731.T": {
       "total": 8,
@@ -218,45 +211,52 @@
       "win_rate": 0.0,
       "total_pnl_pct": -14.24
     },
-    "ES": {
-      "total": 19,
-      "wins": 0,
+    "LHX": {
+      "total": 24,
+      "wins": 5,
       "losses": 19,
+      "win_rate": 20.8,
+      "total_pnl_pct": -22.77
+    },
+    "ES": {
+      "total": 24,
+      "wins": 0,
+      "losses": 24,
       "win_rate": 0.0,
-      "total_pnl_pct": -32.11
+      "total_pnl_pct": -40.56
     }
   },
   "4_library_overview": {
     "technical": {
-      "files": 33,
+      "files": 38,
       "subdirs": 3
     },
     "fundamentals": {
-      "files": 614,
+      "files": 785,
       "subdirs": 43
     },
     "sentiment": {
-      "files": 91,
-      "subdirs": 11
+      "files": 113,
+      "subdirs": 12
     },
     "darkpool": {
-      "files": 58,
-      "subdirs": 11
+      "files": 70,
+      "subdirs": 12
     },
     "institutional": {
-      "files": 592,
-      "subdirs": 11
+      "files": 613,
+      "subdirs": 12
     },
     "macro": {
-      "files": 58,
+      "files": 73,
       "subdirs": 0
     },
     "knowledge": {
-      "files": 70,
-      "subdirs": 11
+      "files": 89,
+      "subdirs": 13
     },
     "index": {
-      "files": 51,
+      "files": 53,
       "subdirs": 0
     }
   },
@@ -710,7 +710,7 @@
   },
   "6_system_state": {
     "_meta": {
-      "generated": "2026-04-13T05:30:01.946279",
+      "generated": "2026-04-20T05:30:01.139302",
       "version": "v29",
       "ec2_instance": "i-0c18bb6d68325dae7",
       "ip": "50.17.25.199"
@@ -727,17 +727,17 @@
         "cmd": "stock_analyzer_bot.py"
       },
       {
-        "pid": "140866",
+        "pid": "566818",
         "script": "system_state.py",
         "cmd": "system_state.py"
       },
       {
-        "pid": "140872",
+        "pid": "566824",
         "script": "error_order_radar.py",
         "cmd": "error_order_radar.py"
       },
       {
-        "pid": "140875",
+        "pid": "566828",
         "script": "error_order_radar.py",
         "cmd": "error_order_radar.py"
       },
@@ -1000,7 +1000,7 @@
       },
       {
         "id": "info",
-        "task": "仮想トラッカー: 64件決済済み",
+        "task": "仮想トラッカー: 79件決済済み",
         "status": "tracking"
       }
     ]
